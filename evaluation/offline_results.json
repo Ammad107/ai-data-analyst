@@ -1,0 +1,118 @@
+{
+  "scope": "Offline deterministic helper regression tests, including simulated recovery and history. Not a live LLM, LangGraph, browser, security or chart relevance benchmark.",
+  "gemini_api_calls": 0,
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "large_csv": {
+    "filename": "agentic_analytics_test_sales.csv",
+    "sha256": "6aa2136977143845fdbb26028986f248c8de98e5fef048aec804a09dfa58ab7a",
+    "rows": 1200
+  },
+  "tests": [
+    {
+      "test": "Sample: revenue, cost, profit and weighted margin",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.03
+    },
+    {
+      "test": "Sample: grouped profit",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.02
+    },
+    {
+      "test": "Sample: zero model calls reported",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.0
+    },
+    {
+      "test": "Data profile: missing values and duplicates",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 8.57
+    },
+    {
+      "test": "Incomplete rows: explicitly excluded from comparison",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 9.36
+    },
+    {
+      "test": "Non-finite input: excluded from comparison",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 11.05
+    },
+    {
+      "test": "Zero revenue: undefined margin handled",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 9.05
+    },
+    {
+      "test": "Invalid metric: rejected",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 1.42
+    },
+    {
+      "test": "Same metric and cost: rejected",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 1.42
+    },
+    {
+      "test": "Monthly trend: sorted dates and invalid-date exclusion",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 16.52
+    },
+    {
+      "test": "Bar chart evidence: group truncation disclosed",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 5.64
+    },
+    {
+      "test": "Simulated HTTP 429: saved-evidence recovery and disclaimer",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.86
+    },
+    {
+      "test": "No saved evidence: malformed recovery input rejected",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.05
+    },
+    {
+      "test": "Financial KPI cards: unambiguous totals only",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.08
+    },
+    {
+      "test": "Follow-up context: completed evidence only (simulated history)",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 0.16
+    },
+    {
+      "test": "Source dataframe: local analysis does not mutate input",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 9.93
+    },
+    {
+      "test": "Original synthetic CSV: totals and 12-month trend benchmark",
+      "status": "PASS",
+      "detail": "",
+      "elapsed_ms": 55.25
+    }
+  ],
+  "live_agent_evaluation": "NOT RUN",
+  "browser_evaluation": "NOT RUN"
+}

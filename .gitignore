@@ -1,4 +1,18 @@
-.streamlit/
+.env
+.env.*
+.venv/
 __pycache__/
-*.csv
-*.xlsx
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Development versions
+agent.py
+agent_v2.py
+agent_v2_fixed.py
+agent_v3.py
+app_v5.py
+app_v6.py
+app_v7.py
+app_v8.py
+app_old_backup.py
